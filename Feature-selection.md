@@ -22,3 +22,18 @@ Correlation can be positive (increase in one value of feature increases the valu
 Heatmap makes it easy to identify which features are most related to the target variable, we will plot heatmap of correlated features using the seaborn library.
 
 [Feature Selection Code](https://towardsdatascience.com/feature-selection-techniques-in-machine-learning-with-python-f24e7da3f36e)
+
+## 4. Backward elimination
+Step-1: Firstly, We need to select a significance level to stay in the model. (SL=0.05)
+
+Step-2: Fit the complete model with all possible predictors/independent variables.
+
+Step-3: Choose the predictor which has the highest P-value, such that.
+
+If P-value >SL, go to step 4.
+Else Finish, and Our model is ready.
+Step-4: Remove that predictor.
+
+Step-5: Rebuild and fit the model with the remaining variables.
+
+[Backward Elimination](https://www.javatpoint.com/backward-elimination-in-machine-learning)
